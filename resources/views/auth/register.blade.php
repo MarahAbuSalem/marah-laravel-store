@@ -10,6 +10,7 @@
       <p class="login-box-msg">Register a new membership</p>
 
       <form action="{{ route('register') }}" method="post">
+        @csrf
         <div class="input-group mb-3">
           <input type="text" class="form-control" placeholder="Full name">
           <div class="input-group-append">
